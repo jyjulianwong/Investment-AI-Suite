@@ -1,0 +1,21 @@
+# Investment AI Suite
+
+> A landing page for the Investment AI Suite, a collection of personal, AI-powered tools for automating investment research, fund management and reporting workflows. The page lists each repository in the suite and shows how they fit together.
+
+## Site
+
+- [Landing page](https://investment-ai-suite.jyjwong.com/): Overview of the suite and a workflow graph of how the projects connect.
+
+## Repositories in the suite
+
+- [Investment-News-Analysis-AI](https://github.com/jyjulianwong/Investment-News-Analysis-AI): Web app plus AWS serverless stack that aggregates daily news snippets and produces AI-generated investment analysis reports.
+- [TradingAgents-Funds](https://github.com/jyjulianwong/TradingAgents-Funds): Forked, modified version of the TradingAgents multi-agent LLM financial trading framework.
+- [TradingAgents-Funds-Runner](https://github.com/jyjulianwong/TradingAgents-Funds-Runner): Docker-based runner that generates reports for a fund watchlist, converts them to PDF and uploads them to S3.
+- [S3-Browser-TradingAgents-Funds-Runner](https://github.com/jyjulianwong/S3-Browser-TradingAgents-Funds-Runner): Simple explorer for Amazon S3 buckets.
+- [Investment-Fund-Reporting-AI](https://github.com/jyjulianwong/Investment-Fund-Reporting-AI): Claude Code automation for maintaining a fund-style financial statements workbook.
+- [Turtle-Quant-1](https://turtle-quant-1.jyjwong.com/): Personal algorithmic equity trading assistant.
+- [Market-Regime-Detector](https://github.com/jyjulianwong/Market-Regime-Detector): Macro-economic regime classification based on Bridgewater All Weather quadrants.
+
+## Source
+
+- [GitHub repository](https://github.com/jyjulianwong/Investment-AI-Suite): Source for this landing page (Vite + React + TypeScript).

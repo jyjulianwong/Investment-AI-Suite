@@ -128,7 +128,8 @@ function WorkflowGraph() {
         target: e.target,
         sourceHandle: `${route.from}-out`,
         targetHandle: `${route.to}-in`,
-        markerEnd: { type: MarkerType.ArrowClosed, color: GOLD, width: 16, height: 16 },
+        // userSpaceOnUse stops the arrowhead from scaling up with the line's stroke width.
+        markerEnd: { type: MarkerType.ArrowClosed, color: GOLD, width: 14, height: 14, markerUnits: 'userSpaceOnUse' },
         selectable: false,
         focusable: false,
         data: {
@@ -313,9 +314,9 @@ function FlowEdge({
           path={path}
           markerEnd={markerEnd}
           className="wf-edge"
-          style={{ stroke: GOLD, strokeWidth: state === 'active' ? 2.4 : 1.6 }}
+          style={{ stroke: GOLD, strokeWidth: state === 'active' ? 1.5 : 1 }}
         />
-        <circle r="3.2" fill="#f3ddae" className="wf-edge-dot">
+        <circle r="2.2" fill="#f3ddae" className="wf-edge-dot">
           <animateMotion dur="3.4s" begin={`${data?.delay ?? 0}s`} repeatCount="indefinite" path={path} />
         </circle>
       </g>

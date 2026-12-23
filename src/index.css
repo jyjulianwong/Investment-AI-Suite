@@ -156,7 +156,7 @@
   }
 
   .wf-edge-dot {
-    filter: drop-shadow(0 0 5px #e7c47e);
+    filter: drop-shadow(0 0 3px #e7c47e);
   }
 
   .shimmer {
